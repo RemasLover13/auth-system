@@ -1,0 +1,25 @@
+# src/test/resources/application-test.yml
+spring:
+  kafka:
+    consumer:
+      group-id: test-email-group
+      auto-offset-reset: earliest
+      properties:
+        max.poll.interval.ms: 10000
+        session.timeout.ms: 10000
+        heartbeat.interval.ms: 3000
+    producer:
+      retries: 1
+      delivery.timeout.ms: 10000
+    listener:
+      ack-mode: manual
+
+email:
+  simulation:
+    success-rate: 1.0
+    max-delay-ms: 10
+
+logging:
+  level:
+    com.remaslover.emailservicespring: DEBUG
+    org.apache.kafka: WARN

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="processRecord()" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-04-26T17:32:11.814Z" hostname="LAPTOP-HDSQO563" time="1.192">
+  <properties/>
+  <testcase name="Should handle empty JSON gracefully" classname="com.remaslover.module.NativeKafkaConsumerTest$ProcessRecordTests" time="0.028"/>
+  <testcase name="Should handle invalid JSON gracefully" classname="com.remaslover.module.NativeKafkaConsumerTest$ProcessRecordTests" time="0.092"/>
+  <testcase name="Should process valid event successfully" classname="com.remaslover.module.NativeKafkaConsumerTest$ProcessRecordTests" time="1.068"/>
+  <system-out><![CDATA[20:32:11.841 [Test worker] INFO com.remaslover.consumer.NativeKafkaConsumer -- Shutting down Kafka consumer...
+20:32:11.842 [Test worker] INFO com.remaslover.consumer.NativeKafkaConsumer -- Kafka consumer closed successfully
+20:32:11.935 [Test worker] INFO com.remaslover.consumer.NativeKafkaConsumer -- Shutting down Kafka consumer...
+20:32:11.936 [Test worker] INFO com.remaslover.consumer.NativeKafkaConsumer -- Kafka consumer closed successfully
+20:32:13.004 [Test worker] INFO com.remaslover.consumer.NativeKafkaConsumer -- Shutting down Kafka consumer...
+20:32:13.005 [Test worker] INFO com.remaslover.consumer.NativeKafkaConsumer -- Kafka consumer closed successfully
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

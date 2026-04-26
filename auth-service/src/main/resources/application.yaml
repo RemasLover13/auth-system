@@ -1,1 +1,53 @@
-spring.application.name=auth-service
+spring:
+  application:
+    name: auth-service
+  r2dbc:
+    url: r2dbc:postgresql://localhost:5432/authdb
+    username: postgres
+    password: postgres
+    pool:
+      initial-size: 10
+      max-size: 50
+      max-idle-time: 30m
+
+  flyway:
+    url: jdbc:postgresql://localhost:5432/authdb
+    user: postgres
+    password: postgres
+    locations: classpath:db/migration
+    baseline-on-migrate: true
+    validate-on-migrate: true
+    validate-migration-naming: true
+
+
+
+
+  kafka:
+    bootstrap-servers: localhost:9092
+
+jwt:
+  secret: ${JWT_SECRET:2e38b90ff061faa9522fa42be5919268b6ab87a5c2f2eeae9ecd0ae4b51d74e4}
+  access-token-ttl: 3600
+  refresh-token-ttl: 604800
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+
+server:
+  port: 8085
+
+kafka:
+  topics:
+    email-verification:
+      name: email-verification-request
+      partitions: 3
+      replicas: 1
+
+logging:
+  level:
+    org.springframework.data.r2dbc: DEBUG
+    io.r2dbc.postgresql.QUERY: DEBUG
+    io.r2dbc.postgresql.PARAM: DEBUG
