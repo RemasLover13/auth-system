@@ -2,7 +2,12 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/auth-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/auth-service.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/auth-service.test.iml" filepath="$PROJECT_DIR$/.idea/modules/auth-service.test.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/auth-system.iml" filepath="$PROJECT_DIR$/.idea/auth-system.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/email-service-native.main.iml" filepath="$PROJECT_DIR$/.idea/modules/email-service-native.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/email-service-spring.main.iml" filepath="$PROJECT_DIR$/.idea/modules/email-service-spring.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/email-service-spring.test.iml" filepath="$PROJECT_DIR$/.idea/modules/email-service-spring.test.iml" />
     </modules>
   </component>
 </project>

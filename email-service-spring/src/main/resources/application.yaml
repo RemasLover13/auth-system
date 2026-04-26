@@ -1,1 +1,28 @@
-spring.application.name=email-service-spring
+spring:
+  kafka:
+    consumer:
+      group-id: email-service-group
+    bootstrap-servers: localhost:9092
+  application:
+    name: email-service-spring
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,loggers
+  endpoint:
+    health:
+      show-details: always
+
+
+email:
+  simulation:
+    success-rate: 0.95
+    max-delay-ms: 2000
+    retry:
+      max-attempts: 3
+      backoff-delay: 5000
+
+server:
+  port: 8086
